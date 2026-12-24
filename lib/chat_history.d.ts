@@ -1,4 +1,4 @@
-import { ChatData } from "./types";
+import { ChatData } from "./types.js";
 declare class ChatHistory {
     private repository;
     constructor();

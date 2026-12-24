@@ -1,8 +1,8 @@
-import { LlmUsage } from "../../types";
-import Manifest from "../../manifest";
-import FunctionCall from "../../function/function_call";
-import { LLMEngineBase } from "../../llms/engines/base";
-import { LlmModel } from "../../llms/model";
+import { LlmUsage } from "../../types.js";
+import Manifest from "../../manifest.js";
+import FunctionCall from "../../function/function_call.js";
+import { LLMEngineBase } from "./base.js";
+import { LlmModel } from "../model.js";
 import OpenAI, { ClientOptions } from "openai";
 import { ChatCompletionMessageParam } from "openai/resources/chat/completions";
 export declare class LLMEngineOpenAIGPT extends LLMEngineBase {

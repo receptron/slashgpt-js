@@ -1,5 +1,5 @@
-import { ChatData } from "../types";
-import Manifest from "../manifest";
+import { ChatData } from "../types.js";
+import Manifest from "../manifest.js";
 import { ClientOptions } from "openai";
 import { LLMModelData } from "./model_resolution";
 export declare class LlmModel {
@@ -10,7 +10,7 @@ export declare class LlmModel {
         role: string;
         res: string | null;
         function_call: import("../function/function_call").default | null;
-        usage: import("../types").LlmUsage | null;
+        usage: import("../types.js").LlmUsage | null;
     }>;
     get_api_key(): string | undefined;
 }

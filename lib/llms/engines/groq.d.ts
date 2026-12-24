@@ -1,7 +1,7 @@
-import Manifest from "../../manifest";
-import FunctionCall from "../../function/function_call";
-import { LLMEngineBase } from "../../llms/engines/base";
-import { LlmModel } from "../../llms/model";
+import Manifest from "../../manifest.js";
+import FunctionCall from "../../function/function_call.js";
+import { LLMEngineBase } from "./base.js";
+import { LlmModel } from "../model.js";
 import { ClientOptions } from "openai";
 import { Groq } from "groq-sdk";
 export declare class LLMEngineGroq extends LLMEngineBase {
