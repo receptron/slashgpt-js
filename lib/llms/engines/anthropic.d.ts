@@ -1,8 +1,8 @@
-import { ChatData, LlmUsage } from "../../types";
-import Manifest from "../../manifest";
-import FunctionCall from "../../function/function_call";
-import { LLMEngineBase } from "../../llms/engines/base";
-import { LlmModel } from "../../llms/model";
+import { ChatData, LlmUsage } from "../../types.js";
+import Manifest from "../../manifest.js";
+import FunctionCall from "../../function/function_call.js";
+import { LLMEngineBase } from "./base.js";
+import { LlmModel } from "../model.js";
 import Anthropic, { ClientOptions } from "@anthropic-ai/sdk";
 import { ChatCompletionMessageParam } from "openai/resources/chat/completions";
 export declare class LLMEngineAnthropic extends LLMEngineBase {

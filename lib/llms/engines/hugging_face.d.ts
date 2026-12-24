@@ -1,7 +1,7 @@
 import { LLMEngineBase } from "./base";
-import { ChatData, Manifest } from "../../types";
+import { ChatData, Manifest } from "../../types.js";
 import { ChatCompletionMessageParam } from "openai/resources/chat/completions";
-import { LlmModel } from "../../llms/model";
+import { LlmModel } from "../model.js";
 export declare class LLMEngineHuggingface extends LLMEngineBase {
     llm_models: LlmModel;
     constructor(model: LlmModel, __option: any);

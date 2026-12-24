@@ -1,8 +1,8 @@
-import { ManifestData } from "./types";
-import Manifest from "./manifest";
-import ChatHistory from "./chat_history";
-import ChatConfig from "./chat_config";
-import { LlmUsage, ChatDataContent } from "./types";
+import { ManifestData } from "./types.js";
+import Manifest from "./manifest.js";
+import ChatHistory from "./chat_history.js";
+import ChatConfig from "./chat_config.js";
+import { LlmUsage, ChatDataContent } from "./types.js";
 declare class ChatSession {
     username: string;
     manifest: Manifest;

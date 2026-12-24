@@ -1,6 +1,6 @@
-import Manifest from "../../manifest";
-import { LLMEngineBase } from "../../llms/engines/base";
-import { LlmModel } from "../../llms/model";
+import Manifest from "../../manifest.js";
+import { LLMEngineBase } from "./base.js";
+import { LlmModel } from "../model.js";
 import Replicate from "replicate";
 export declare class LLMEngineReplicate extends LLMEngineBase {
     replicate: Replicate;

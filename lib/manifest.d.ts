@@ -1,4 +1,4 @@
-import { ManifestData } from "./types";
+import { ManifestData } from "./types.js";
 export declare class Manifest {
     private data;
     base_dir: string;

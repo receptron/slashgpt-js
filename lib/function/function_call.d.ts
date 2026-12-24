@@ -1,5 +1,5 @@
-import Manifest from "../manifest";
-import ChatHistory from "../chat_history";
+import Manifest from "../manifest.js";
+import ChatHistory from "../chat_history.js";
 declare class FunctionCall {
     private manifest;
     private function_call_data;

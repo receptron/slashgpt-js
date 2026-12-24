@@ -1,4 +1,4 @@
-export type { Manifest } from "./manifest";
+export type { Manifest } from "./manifest.js";
 export type LlmUsage = {
     prompt_tokens: number;
     completion_tokens: number;
