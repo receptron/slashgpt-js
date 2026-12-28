@@ -26,6 +26,7 @@
   "homepage": "https://github.com/isamu/slashgpt-js#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@huggingface/tasks": "^0.12.9",
     "@types/eventsource": "^3.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
