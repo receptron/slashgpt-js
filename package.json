@@ -26,6 +26,7 @@
   "homepage": "https://github.com/isamu/slashgpt-js#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@huggingface/tasks": "^0.12.9",
     "@types/eventsource": "^3.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
@@ -41,7 +42,6 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.24.3",
     "@huggingface/inference": "^2.7.1",
-    "@huggingface/tasks": "^0.12.9",
     "eventsource": "^5.1.7",
     "graphql": "^16.11.0",
     "graphql-request": "^7.4.0",
