@@ -69,4 +69,4 @@ main();
 
 ```
 
-OPENAI_API_KEY=sk-xxxxxx npx ts-node simple_client.ts
+OPENAI_API_KEY=sk-xxxxxx npx tsx simple_client.ts
